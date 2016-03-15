@@ -14,7 +14,9 @@ Sofware install:
 
 also:
 
-sudo apt-get install libapache2-mod_wsgi
+sudo apt-get install libapache2-mod_wsgi redis-server
+
+(in the chef packages its called redis, not sure how come)
 
 
 To install varnish 4.0 do:
